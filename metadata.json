@@ -1,0 +1,7 @@
+{
+  "name": "GameRoute – Planejador de Jogos",
+  "description": "Hub estratégico para jogadores de mundo aberto (RDR2, Minecraft) planejar exploração, localizar itens raros e acompanhar progresso.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

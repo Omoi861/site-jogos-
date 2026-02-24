@@ -1,0 +1,23 @@
+<div class="flex flex-col h-screen overflow-hidden bg-game-bg">
+  <!-- Main Content Area -->
+  <main class="flex-1 overflow-y-auto pb-24">
+    <router-outlet></router-outlet>
+  </main>
+
+  <!-- Bottom Navigation -->
+  <nav class="fixed bottom-0 left-0 right-0 bg-game-card/80 backdrop-blur-xl border-t border-game-border px-4 py-2 z-50">
+    <div class="max-w-md mx-auto flex justify-between items-center">
+      @for (tab of tabs; track tab.id) {
+        <a
+          [routerLink]="tab.route"
+          routerLinkActive="text-game-accent"
+          [routerLinkActiveOptions]="{exact: true}"
+          class="flex flex-col items-center justify-center w-16 py-1 transition-all duration-200 text-white/50 hover:text-white"
+        >
+          <mat-icon class="mb-1">{{ tab.icon }}</mat-icon>
+          <span class="text-[10px] font-medium uppercase tracking-wider">{{ tab.label }}</span>
+        </a>
+      }
+    </div>
+  </nav>
+</div>
